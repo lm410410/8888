@@ -1,0 +1,160 @@
+跳至主要內容
+Google Classroom
+Classroom
+114資三孝專題實作
+首頁
+日曆
+報名的課程
+待辦事項
+1
+114資三孝專題實作
+1
+113資二孝_網頁設計丙級
+封存的課程
+設定
+寫一個五個學校、景點、美食(擇一或自訂)的介紹網頁，存成index.html檔案上傳
+寫一個五個學校、景點、美食(擇一或自訂)的介紹網頁，存成index.html檔案上傳
+黃信育
+•
+10月30日
+100 分
+課程留言
+你的作業
+已繳交
+index.html
+HTML
+
+私人留言
+作業詳細資料
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新北景點介紹</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC&family=Noto+Sans+TC&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #3498db;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-family: 'Noto Serif TC', serif;
+        }
+        .container {
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .spot {
+            width: 30%;
+            margin-bottom: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        .spot:hover {
+            transform: translateY(-10px);
+        }
+        .spot img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .spot-content {
+            padding: 15px;
+        }
+        .spot h2 {
+            font-size: 1.5rem;
+            margin: 10px 0;
+        }
+        .spot p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>探索新北市的美麗景點</h1>
+        <p>讓我們一起走進新北市，發現那些美麗的景點吧！</p>
+    </header>
+
+    <div class="container">
+        <!-- 九份 -->
+        <div class="spot">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jiufen_Old_Street.JPG/1024px-Jiufen_Old_Street.JPG" alt="九份">
+            <div class="spot-content">
+                <h2>九份</h2>
+                <p>九份是新北市最具代表性的觀光景點之一。這個山城擁有懷舊的老街，街道上滿是小吃、手工藝品店和茶樓。尤其是日落時分，從九份的高處俯瞰整個基隆嶼，景色非常迷人。</p>
+            </div>
+        </div>
+
+        <!-- 金山老街 -->
+        <div class="spot">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Jinshan_Old_Street_2.jpg/1024px-Jinshan_Old_Street_2.jpg" alt="金山老街">
+            <div class="spot-content">
+                <h2>金山老街</h2>
+                <p>金山是新北市北部的美麗海濱城鎮，這裡的老街擁有濃厚的歷史氛圍。金山老街除了有當地特色的美食，如金山豆花、山產小吃等，還能漫遊在古老的街道上，感受當地的文化與傳統。</p>
+            </div>
+        </div>
+
+        <!-- 三峽老街 -->
+        <div class="spot">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/72/Sanxia_old_street.jpg" alt="三峽老街">
+            <div class="spot-content">
+                <h2>三峽老街</h2>
+                <p>三峽老街以其古色古香的建築和傳統的小吃而著名。這條老街不僅能品嚐到豐富的台灣小吃，還可以參觀一些歷史遺跡，如三峽清水祖師廟。這裡的木造建築、老街風貌，讓人有種穿越時光的感覺。</p>
+            </div>
+        </div>
+
+        <!-- 淡水老街 -->
+        <div class="spot">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Tamsui_Old_Street_2.JPG/1024px-Tamsui_Old_Street_2.JPG" alt="淡水老街">
+            <div class="spot-content">
+                <h2>淡水老街</h2>
+                <p>淡水老街是融合古早味和現代化的景點，這裡有濱海風情，沿街的商店販售台灣特色小吃和紀念品。你可以沿著淡水河散步，欣賞夕陽，或是參觀紅毛城等歷史建築，是個充滿浪漫氣息的地方。</p>
+            </div>
+        </div>
+
+        <!-- 富貴角燈塔 -->
+        <div class="spot">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Fuguijiao_Lighthouse.jpg/1024px-Fuguijiao_Lighthouse.jpg" alt="富貴角燈塔">
+            <div class="spot-content">
+                <h2>富貴角燈塔</h2>
+                <p>富貴角燈塔位於新北市最北端，是台灣最古老的燈塔之一。燈塔不僅是航海指標，也是賞景的好地方。從燈塔頂端，能俯瞰壯闊的海景和陸地，尤其是海岸線在夕陽的映照下，美麗得令人難忘。</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 新北景點探索</p>
+    </footer>
+
+</body>
+</html>
+index.html
+目前顯示的是「index.html」。
